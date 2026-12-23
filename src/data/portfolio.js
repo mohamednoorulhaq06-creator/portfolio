@@ -1,0 +1,66 @@
+export const portfolio = {
+  name: 'Mohamed Noorul Haq M.',
+  monogram: 'NH.',
+  title: 'AI & Data Science Undergraduate',
+  location: 'Chennai, India',
+  status: 'Open to internships',
+  graduation: '2028',
+  cgpa: '8.53/10',
+  introduction: 'Exploring machine learning, natural language processing and building practical AI-powered applications.',
+  about: 'A third-year AI & Data Science undergraduate interested in machine learning, NLP, data analysis and applied AI. Experienced in academic and collaborative projects, with an interest in building practical, data-driven solutions.',
+  education: {
+    degree: 'B.Tech Artificial Intelligence and Data Science',
+    institution: 'B.S. Abdur Rahman Crescent Institute of Science and Technology',
+    location: 'Chennai',
+  },
+  email: 'mohamednoorulhaq06@gmail.com',
+  // Add verified URLs when available. Empty links are hidden throughout the site.
+  links: { github: 'https://github.com/mohamednoorulhaq06-creator', linkedin: 'https://www.linkedin.com/in/mohamed-noorul-haq-m/' },
+  resume: __HAS_RESUME__ ? '/resume.pdf' : '',
+  projects: [
+    {
+      name: 'Amazon Review Intelligence',
+      category: 'Machine learning · NLP',
+      description: 'A notebook-based analysis of Amazon reviews combining fake review classification, sentiment analysis and unsupervised clustering.',
+      detail: 'Evaluated three classifiers using 10,000 labelled reviews.',
+      metrics: [
+        { value: '73.42%', label: 'Reviewer-held-out macro F1' },
+        { value: '71.81%', label: 'Product-held-out macro F1' },
+      ],
+      metricNote: 'Logistic Regression',
+      technologies: ['Python', 'Pandas', 'Scikit-learn', 'TF-IDF', 'VADER', 'SVD'],
+      repository: '',
+    },
+    {
+      name: 'MCP Sentinel',
+      category: 'AI security',
+      description: 'An AI tool security gateway designed to identify suspicious tool behaviour and prompt injection.',
+      contribution: 'Frontend development and application testing as part of Team MATCHAA.',
+      technologies: ['React', 'Django REST API', 'Model Context Protocol'],
+      repository: 'https://github.com/mohamednoorulhaq06-creator/Mcp-Sentinel',
+    },
+    {
+      name: 'MATCHA',
+      category: 'Applied AI · Collaboration',
+      description: 'A collaborative team project for matching hackathon teammates by skills and project requirements. Pretrained Mistral 7B through Ollama evaluates idea feasibility and provides implementation guidance.',
+      technologies: ['React', 'Django REST Framework', 'Mistral 7B', 'Ollama', 'SQLite/PostgreSQL'],
+      repository: 'https://github.com/mohamednoorulhaq06-creator/matcha-ai-platform',
+    },
+  ],
+  skills: [
+    { category: 'Programming', items: ['Python', 'SQL'] },
+    { category: 'Machine Learning & NLP', items: ['Classification', 'Clustering', 'Model evaluation', 'TF-IDF', 'Sentiment analysis'] },
+    { category: 'Data Science', items: ['Pandas', 'NumPy', 'Scikit-learn', 'Matplotlib', 'Seaborn', 'EDA', 'Data preprocessing'] },
+    { category: 'Database, Cloud & AI', items: ['MySQL', 'AWS', 'Ollama', 'LLM integration'] },
+    { category: 'Tools', items: ['Git', 'GitHub', 'Jupyter Notebook', 'VS Code'] },
+  ],
+  achievements: [
+    { title: "Special Recognition 2 — Megathon, Fusion for Future '26, DRESTEIN '26", organization: 'Saveetha Engineering College', date: 'September 2026', description: 'Recognized for MCP Sentinel as part of Team MATCHAA at a national-level intercollegiate technical fest.' },
+  ],
+  certifications: [
+    { title: 'Machine Learning with Python: Build Real-World ML Models', issuer: 'IBM (Coursera)', url: '' },
+    { title: 'Foundations of AI and Machine Learning', issuer: 'Microsoft (Coursera)', url: '' },
+    { title: 'AWS Cloud Solutions Architect Professional Certificate', issuer: 'AWS (Coursera)', url: '' },
+    { title: 'Data Analytics Traineeship', issuer: 'Maiyyam', url: '' },
+  ],
+}
