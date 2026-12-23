@@ -7,7 +7,7 @@ export const portfolio = {
   graduation: '2028',
   cgpa: '8.53/10',
   introduction: 'Exploring machine learning, natural language processing and building practical AI-powered applications.',
-  about: 'A third-year AI & Data Science undergraduate interested in machine learning, NLP, data analysis and applied AI. Experienced in academic and collaborative projects, with an interest in building practical, data-driven solutions.',
+  about: "I'm a third-year AI & Data Science undergraduate at B.S. Abdur Rahman Crescent Institute of Science and Technology. My interests include machine learning, natural language processing and data analysis. I enjoy applying these technologies through practical projects and collaborative development.",
   education: {
     degree: 'B.Tech Artificial Intelligence and Data Science',
     institution: 'B.S. Abdur Rahman Crescent Institute of Science and Technology',

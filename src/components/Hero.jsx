@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Download, MapPin } from 'lucide-react'
+import { ArrowDown, Download, MapPin } from 'lucide-react'
 import { SocialLinks } from './Shared'
 
 export default function Hero({ data }) {
@@ -15,7 +15,7 @@ export default function Hero({ data }) {
       <SocialLinks links={data.links} />
     </div>
     <aside className="academic-card" aria-label="Academic summary">
-      <div className="card-topline"><span className="eyebrow">Academic profile</span><ArrowUpRight size={18} aria-hidden="true" /></div>
+      <div className="card-topline"><span className="eyebrow">Academic profile</span></div>
       <p className="academic-degree">{data.education.degree}</p>
       <p className="academic-school">{data.education.institution}</p>
       <div className="academic-stats">

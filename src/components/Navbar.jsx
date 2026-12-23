@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
-import { CodeXml, Menu, Moon, Sun, X } from 'lucide-react'
-import { ExternalLink } from './Shared'
+import { Menu, Moon, Sun, X } from 'lucide-react'
+import { BrandIcon, ExternalLink } from './Shared'
 
 const navigation = [ ['About', '#about'], ['Projects', '#projects'], ['Skills', '#skills'], ['Contact', '#contact'] ]
 
@@ -22,7 +22,7 @@ export default function Navbar({ data, theme, onToggleTheme }) {
         {navigation.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
       </nav>
       <div className="nav-actions">
-        {data.links.github && <ExternalLink href={data.links.github} className="nav-github"><CodeXml size={17} aria-hidden="true" /> <span>GitHub</span></ExternalLink>}
+        {data.links.github && <ExternalLink href={data.links.github} className="nav-github"><BrandIcon name="github" size={17} /> <span>GitHub</span></ExternalLink>}
         <button className="icon-button" type="button" onClick={onToggleTheme} aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`}>
           {theme === 'light' ? <Moon size={18} /> : <Sun size={18} />}
         </button>

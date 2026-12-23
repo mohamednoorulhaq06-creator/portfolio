@@ -1,5 +1,5 @@
-import { ArrowUpRight, CodeXml } from 'lucide-react'
-import { ExternalLink, SectionHeading } from './Shared'
+import { ArrowUpRight } from 'lucide-react'
+import { BrandIcon, ExternalLink, SectionHeading } from './Shared'
 
 function ProjectCard({ project, featured = false }) {
   return <article className={`project-card ${featured ? 'featured-project' : ''}`}>
@@ -10,7 +10,7 @@ function ProjectCard({ project, featured = false }) {
       {project.detail && <p className="project-detail">{project.detail}</p>}
       {project.contribution && <p className="project-detail"><strong>My contribution</strong> · {project.contribution}</p>}
       <ul className="tags" aria-label="Technologies">{project.technologies.map(tech => <li key={tech}>{tech}</li>)}</ul>
-      {project.repository && <ExternalLink href={project.repository} className="text-link"><CodeXml size={16} aria-hidden="true" /> View repository <ArrowUpRight size={15} aria-hidden="true" /></ExternalLink>}
+      {project.repository && <ExternalLink href={project.repository} className="text-link"><BrandIcon name="github" /> View repository <ArrowUpRight size={15} aria-hidden="true" /></ExternalLink>}
     </div>
     {project.metrics && <div className="metrics-panel">
       <p className="eyebrow">Model evaluation</p>
